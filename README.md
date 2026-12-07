@@ -6,6 +6,13 @@
 
 *Formula 1 Fan*
 
+- 📗 Currently studying at Télécom Paris (France)
+- 🖥️ Passioned by software engineering since 15 years old
+- 📝 Already worked several times in a team on modifications for the Minecraft video game
+- 👾 Author of multiple solo-made video games
+- 📈 Data analysis
+
+
 <!--
 **adelinkaszyca/adelinkaszyca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
