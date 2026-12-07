@@ -15,6 +15,8 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
+## Background
+
 - 📗 Currently studying at Télécom Paris (France)
 - 🖥️ Passioned by software engineering since 15 years old
 - 📝 Already worked several times in a team on modifications for the Minecraft video game
