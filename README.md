@@ -6,6 +6,8 @@
 
 *Formula 1 Fan*
 
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-username/)
+
 - 📗 Currently studying at Télécom Paris (France)
 - 🖥️ Passioned by software engineering since 15 years old
 - 📝 Already worked several times in a team on modifications for the Minecraft video game
