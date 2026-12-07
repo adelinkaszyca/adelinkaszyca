@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hello ! I'm Adelin.
+
+*Aspiring Software Developer*
+*Formula 1 Fan*
 
 <!--
 **adelinkaszyca/adelinkaszyca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
