@@ -1,6 +1,6 @@
 ![](https://github.com/adelinkaszyca/adelinkaszyca/blob/main/banner.png)
 
-## Hello ! I'm Adelin.
+## 🏎️ Hello ! I'm Adelin. 🏁
 
 *Aspiring Software Developer*
 
