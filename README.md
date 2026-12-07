@@ -6,7 +6,9 @@
 
 *Formula 1 Fan*
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-username/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adelin-kaszyca-7ab39243b/)
+
+[https://img.shields.io/badge/C%23?style=plastic&logo=c-sharp&logoColor=blue]
 
 - 📗 Currently studying at Télécom Paris (France)
 - 🖥️ Passioned by software engineering since 15 years old
